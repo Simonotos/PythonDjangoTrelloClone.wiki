@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/9849666/how-to-remove-the-prefix-of-a-table-for-a-django-model
